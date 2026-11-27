@@ -1,11 +1,11 @@
 Package: svmodt
 Type: Package
 Title: Linear SVM-Based Recursive Decision Trees
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person(
       "Aneesh", "Agarwal",
-      email = "aaga0022@student.monash.edu",
+      email = "aneesh.agarwal@monash.edu",
       role = c("aut", "cre", "cph")
     ),
     person(
