@@ -4,7 +4,7 @@
 #' fine needle aspirates (FNA) of breast masses. It is commonly used for
 #' classification tasks to distinguish between benign and malignant tumors.
 #'
-#' @format A data frame with 569 rows and 32 columns:
+#' @format A data frame with 569 rows and 31 columns:
 #' \describe{
 #'   \item{radius_mean}{Mean of radius}
 #'   \item{radius_se}{Standard error of radius}

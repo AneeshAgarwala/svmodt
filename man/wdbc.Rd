@@ -5,7 +5,7 @@
 \alias{wdbc}
 \title{Wisconsin Diagnostic Breast Cancer Dataset}
 \format{
-A data frame with 569 rows and 32 columns:
+A data frame with 569 rows and 31 columns:
 \describe{
   \item{radius_mean}{Mean of radius}
   \item{radius_se}{Standard error of radius}
